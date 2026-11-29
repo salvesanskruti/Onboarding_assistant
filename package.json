@@ -1,0 +1,21 @@
+{
+  "name": "onboarding-assistant",
+  "version": "1.0.0",
+  "description": "Role-based employee onboarding platform - JWT auth, RBAC, templates, sign-off workflows, analytics, RAG Q&A",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "dev:client": "npm --prefix frontend run dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.13.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

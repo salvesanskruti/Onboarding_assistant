@@ -1,0 +1,487 @@
+{
+  "backend": {
+    "name": "Backend Developer",
+    "desc": "APIs, services, infrastructure",
+    "days": [
+      {
+        "label": "Orientation",
+        "tasks": [
+          {
+            "title": "Read company policies",
+            "desc": "Security, PTO, and code of conduct.",
+            "id": "backend-d1-t1",
+            "steps": [
+              "Open the Security policy doc and read it in full",
+              "Open the PTO policy doc and read it in full",
+              "Read the code of conduct",
+              "Confirm in the checklist that you understand and agree"
+            ],
+            "requiresSignoff": true
+          },
+          {
+            "title": "Git & GitHub setup",
+            "desc": "Accept org invite, set up commit signing.",
+            "id": "backend-d1-t2",
+            "steps": [
+              "Accept the GitHub org invite from your email",
+              "Enable two-factor authentication on GitHub",
+              "Set up commit signing and push a signed test commit",
+              "Join your team's GitHub team"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet your onboarding buddy",
+            "desc": "30-min intro call.",
+            "id": "backend-d1-t3",
+            "steps": [
+              "Find your buddy's name in the welcome email",
+              "Book a 30-minute slot in their calendar",
+              "Attend the call and write down two follow-ups"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "Environment & architecture",
+        "tasks": [
+          {
+            "title": "Backend architecture walkthrough",
+            "desc": "Core services, infra, and data flow.",
+            "id": "backend-d2-t1",
+            "steps": [
+              "Read the architecture overview page",
+              "Attend or watch the walkthrough session",
+              "Sketch the data flow of one request end to end"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Set up local dev environment",
+            "desc": "Run setup.sh, confirm `make up` works.",
+            "id": "backend-d2-t2",
+            "steps": [
+              "Clone the repository",
+              "Run the setup script without errors",
+              "Start the stack and confirm the app loads locally",
+              "Run the test suite once and confirm it passes"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Request staging access",
+            "desc": "Post the access request template in #it-access.",
+            "id": "backend-d2-t3",
+            "steps": [
+              "Fill in the access request template",
+              "Post it in #it-access",
+              "Confirm you can log in to staging"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "First contribution",
+        "tasks": [
+          {
+            "title": "Pick up your first task",
+            "desc": "A scoped good-first-issue, reviewed by your buddy.",
+            "id": "backend-d3-t1",
+            "steps": [
+              "Choose a good-first-issue with your buddy",
+              "Comment on the issue that you're taking it",
+              "Agree the scope and definition of done"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Join daily standup",
+            "desc": "10:00 local time.",
+            "id": "backend-d3-t2",
+            "steps": [
+              "Add the standup to your calendar",
+              "Attend one standup",
+              "Post your first written update"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Open your first PR",
+            "desc": "Follow branch naming convention: type/short-description.",
+            "id": "backend-d3-t3",
+            "steps": [
+              "Create a branch using the type/short-description convention",
+              "Push your change and open a pull request",
+              "Get one review and address the feedback"
+            ],
+            "requiresSignoff": true
+          }
+        ]
+      }
+    ]
+  },
+  "frontend": {
+    "name": "Frontend Developer",
+    "desc": "UI, design systems, client apps",
+    "days": [
+      {
+        "label": "Orientation",
+        "tasks": [
+          {
+            "title": "Read company policies",
+            "desc": "Security, PTO, and code of conduct.",
+            "id": "frontend-d1-t1",
+            "steps": [
+              "Open the Security policy doc and read it in full",
+              "Open the PTO policy doc and read it in full",
+              "Read the code of conduct",
+              "Confirm in the checklist that you understand and agree"
+            ],
+            "requiresSignoff": true
+          },
+          {
+            "title": "Git & GitHub setup",
+            "desc": "Accept org invite, join web-app team.",
+            "id": "frontend-d1-t2",
+            "steps": [
+              "Accept the GitHub org invite from your email",
+              "Enable two-factor authentication on GitHub",
+              "Set up commit signing and push a signed test commit",
+              "Join your team's GitHub team"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet your onboarding buddy",
+            "desc": "30-min intro call.",
+            "id": "frontend-d1-t3",
+            "steps": [
+              "Find your buddy's name in the welcome email",
+              "Book a 30-minute slot in their calendar",
+              "Attend the call and write down two follow-ups"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "Environment & design system",
+        "tasks": [
+          {
+            "title": "Design system walkthrough",
+            "desc": "Component library, tokens, Figma handoff.",
+            "id": "frontend-d2-t1",
+            "steps": [
+              "Open the component library and browse the core components",
+              "Read the design tokens page",
+              "Walk through one Figma handoff with your buddy"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Set up local dev environment",
+            "desc": "Install deps, run app against staging APIs.",
+            "id": "frontend-d2-t2",
+            "steps": [
+              "Clone the repository",
+              "Run the setup script without errors",
+              "Start the stack and confirm the app loads locally",
+              "Run the test suite once and confirm it passes"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Get Figma access",
+            "desc": "Check for the invite email.",
+            "id": "frontend-d2-t3",
+            "steps": [
+              "Check your inbox for the Figma invite",
+              "Accept the invite and open the team file",
+              "Duplicate a component to test edit access"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "First contribution",
+        "tasks": [
+          {
+            "title": "Pick up your first task",
+            "desc": "A small UI fix or component.",
+            "id": "frontend-d3-t1",
+            "steps": [
+              "Choose a good-first-issue with your buddy",
+              "Comment on the issue that you're taking it",
+              "Agree the scope and definition of done"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Join daily standup",
+            "desc": "10:00 local time.",
+            "id": "frontend-d3-t2",
+            "steps": [
+              "Add the standup to your calendar",
+              "Attend one standup",
+              "Post your first written update"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Open your first PR",
+            "desc": "Follow branch naming convention.",
+            "id": "frontend-d3-t3",
+            "steps": [
+              "Create a branch using the type/short-description convention",
+              "Push your change and open a pull request",
+              "Get one review and address the feedback"
+            ],
+            "requiresSignoff": true
+          }
+        ]
+      }
+    ]
+  },
+  "designer": {
+    "name": "Product Designer",
+    "desc": "Research, UX, visual design",
+    "days": [
+      {
+        "label": "Orientation",
+        "tasks": [
+          {
+            "title": "Read company policies",
+            "desc": "Security, PTO, and code of conduct.",
+            "id": "designer-d1-t1",
+            "steps": [
+              "Open the Security policy doc and read it in full",
+              "Open the PTO policy doc and read it in full",
+              "Read the code of conduct",
+              "Confirm in the checklist that you understand and agree"
+            ],
+            "requiresSignoff": true
+          },
+          {
+            "title": "Get Figma & Notion access",
+            "desc": "Provisioned automatically.",
+            "id": "designer-d1-t2",
+            "steps": [
+              "Accept the Figma invite",
+              "Accept the Notion invite",
+              "Open the team workspace in both tools"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet your onboarding buddy",
+            "desc": "30-min intro call.",
+            "id": "designer-d1-t3",
+            "steps": [
+              "Find your buddy's name in the welcome email",
+              "Book a 30-minute slot in their calendar",
+              "Attend the call and write down two follow-ups"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "Process & systems",
+        "tasks": [
+          {
+            "title": "Design system walkthrough",
+            "desc": "Tokens, components, handoff process.",
+            "id": "designer-d2-t1",
+            "steps": [
+              "Open the component library and browse the core components",
+              "Read the design tokens page",
+              "Walk through one Figma handoff with your buddy"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Review recent research",
+            "desc": "Last two quarters of research summaries.",
+            "id": "designer-d2-t2",
+            "steps": [
+              "Read the last two quarters of research summaries",
+              "Note three insights that surprised you"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet PM and eng counterparts",
+            "desc": "Intro calls with your team.",
+            "id": "designer-d2-t3",
+            "steps": [
+              "List your PM and engineering counterparts",
+              "Book intro calls with each",
+              "Write down what each expects from design"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "First contribution",
+        "tasks": [
+          {
+            "title": "Shadow a design review",
+            "desc": "Observe critique and sign-off process.",
+            "id": "designer-d3-t1",
+            "steps": [
+              "Ask your buddy which review to join",
+              "Attend and observe the critique and sign-off",
+              "Write down how decisions get made"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Join daily standup",
+            "desc": "10:00 local time.",
+            "id": "designer-d3-t2",
+            "steps": [
+              "Add the standup to your calendar",
+              "Attend one standup",
+              "Post your first written update"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Ship your first small design",
+            "desc": "Scoped with your manager.",
+            "id": "designer-d3-t3",
+            "steps": [
+              "Agree scope with your manager",
+              "Share the design for critique",
+              "Get final sign-off and hand off to engineering"
+            ],
+            "requiresSignoff": true
+          }
+        ]
+      }
+    ]
+  },
+  "pm": {
+    "name": "Product Manager",
+    "desc": "Roadmap, strategy, cross-team work",
+    "days": [
+      {
+        "label": "Orientation",
+        "tasks": [
+          {
+            "title": "Read company policies",
+            "desc": "Security, PTO, and code of conduct.",
+            "id": "pm-d1-t1",
+            "steps": [
+              "Open the Security policy doc and read it in full",
+              "Open the PTO policy doc and read it in full",
+              "Read the code of conduct",
+              "Confirm in the checklist that you understand and agree"
+            ],
+            "requiresSignoff": true
+          },
+          {
+            "title": "Get tool access",
+            "desc": "Notion, Slack, analytics dashboards.",
+            "id": "pm-d1-t2",
+            "steps": [
+              "Accept the Notion and Slack invites",
+              "Request analytics dashboard access",
+              "Bookmark the three dashboards you'll use most"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet your onboarding buddy",
+            "desc": "30-min intro call.",
+            "id": "pm-d1-t3",
+            "steps": [
+              "Find your buddy's name in the welcome email",
+              "Book a 30-minute slot in their calendar",
+              "Attend the call and write down two follow-ups"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "Context & team",
+        "tasks": [
+          {
+            "title": "Read the current roadmap",
+            "desc": "Quarterly plan and last two retro docs.",
+            "id": "pm-d2-t1",
+            "steps": [
+              "Read the quarterly plan",
+              "Read the last two retro docs",
+              "Write down two questions for your manager"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Meet eng & design leads",
+            "desc": "1:1 intro calls.",
+            "id": "pm-d2-t2",
+            "steps": [
+              "Book a 1:1 with the engineering lead",
+              "Book a 1:1 with the design lead"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Sit in on customer calls",
+            "desc": "Two recorded calls.",
+            "id": "pm-d2-t3",
+            "steps": [
+              "Find two recorded customer calls",
+              "Watch both and take notes",
+              "Share your top takeaway with your buddy"
+            ],
+            "requiresSignoff": false
+          }
+        ]
+      },
+      {
+        "label": "First contribution",
+        "tasks": [
+          {
+            "title": "Join daily standup",
+            "desc": "10:00 local time.",
+            "id": "pm-d3-t1",
+            "steps": [
+              "Add the standup to your calendar",
+              "Attend one standup",
+              "Post your first written update"
+            ],
+            "requiresSignoff": false
+          },
+          {
+            "title": "Write a mini one-pager",
+            "desc": "Small scoped proposal.",
+            "id": "pm-d3-t2",
+            "steps": [
+              "Pick a small scoped problem with your manager",
+              "Draft the one-pager",
+              "Get feedback from one engineer and one designer"
+            ],
+            "requiresSignoff": true
+          },
+          {
+            "title": "Attend sprint planning",
+            "desc": "Every other Monday.",
+            "id": "pm-d3-t3",
+            "steps": [
+              "Add sprint planning to your calendar",
+              "Attend it and note how work is estimated"
+            ],
+            "requiresSignoff": true
+          }
+        ]
+      }
+    ]
+  }
+}
